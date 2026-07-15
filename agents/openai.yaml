@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Design Instruction"
+  short_description: "Build clear, safe, accessible product interfaces"
+  default_prompt: "Use $ai-design-instruction to implement this product interface with proportional UX and engineering checks."
